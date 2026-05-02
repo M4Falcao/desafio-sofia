@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Sofia &lt;3</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-collage">
+        <div class="sticker sticker-1">🦋</div>
+        <div class="sticker sticker-2">🎀</div>
+        <div class="sticker sticker-3">💿</div>
+        <div class="sticker sticker-4">🍒</div>
+        <div class="sticker sticker-5">XOXO</div>
+        <div class="sticker sticker-6">💖</div>
+        <div class="sticker sticker-7">BFF</div>
+        <div class="sticker sticker-8">💋</div>
+        <div class="sticker sticker-9">🛼</div>
+        <div class="sticker sticker-10">🌸</div>
+        <div class="sticker sticker-11">2000s</div>
+        <div class="sticker sticker-12">📱</div>
+    </div>
+    
+    <div class="container">
+        <h1>Digite a senha secreta... 💖</h1>
+        
+        <div class="input-wrapper">
+            <input type="text" id="passphrase-input" placeholder="********" autocomplete="off" spellcheck="false">
+            <span class="sparkle">✨</span>
+        </div>
+
+        <div id="error-message" class="hidden">Oops, letra errada! Tente de novo 💔</div>
+
+        <div class="gallery" id="image-gallery">
+            <!-- Images will be injected here -->
+        </div>
+
+        <div id="success-message" class="hidden">
+            <h2>💖 VOCÊ CONSEGUIU! 💖</h2>
+            <p>Eu te amo muito, Sofia! 🥰</p>
+        </div>
+    </div>
+
+    <!-- Modal for images -->
+    <div id="image-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modal-img" src="" alt="Imagem Ampliada">
+            <p id="modal-text">Texto fofo aqui</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
